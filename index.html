@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Will You Be My Valentine 💖</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #f8cdda, #d3a4f7);
+      overflow: hidden;
+    }
+
+    /* FLOATING PHOTOS */
+    .bg-photos {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .bg-photos img {
+      position: absolute;
+      width: 300px; /* BIGGER SIZE */
+      height: 250px;
+      object-fit: cover;
+      border-radius: 20px;
+      opacity: 0.35;
+      animation: float 8s ease-in-out infinite;
+    }
+
+    .bg-photos img:nth-child(1) {
+      top: 10%;
+      left: 8%;
+    }
+
+    .bg-photos img:nth-child(2) {
+      bottom: 15%;
+      right: 5%;
+      animation-delay: 2s;
+    }
+
+    .bg-photos img:nth-child(3) {
+      top: 70%;
+      left: 40%;
+      animation-delay: 4s;
+    }
+
+    @keyframes float {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-30px); }
+    }
+
+    /* CARD */
+    .card {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: white;
+      width: 80%;
+      max-width: 700px;
+      padding: 50px;
+      border-radius: 30px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+      z-index: 5;
+    }
+
+    h1 {
+      font-size: 36px;
+      color: #b03060;
+      margin-bottom: 30px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    button {
+      padding: 14px 30px;
+      border-radius: 999px;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    #yesBtn {
+      background: #b03060;
+      color: white;
+      font-weight: 600;
+    }
+
+    #yesBtn:hover {
+      transform: scale(1.1);
+    }
+
+    #noBtn {
+      background: #ffd1dc;
+      color: #b03060;
+      position: relative;
+    }
+
+    .floating-text {
+      position: absolute;
+      background: rgba(255,105,180,0.95);
+      color: white;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+      white-space: nowrap;
+      pointer-events: none;
+      animation: floatText 4s ease forwards;
+      z-index: 10;
+    }
+
+    @keyframes floatText {
+      0% { opacity: 0; transform: translateY(10px); }
+      20% { opacity: 1; }
+      100% { opacity: 0; transform: translateY(-20px); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- BACKGROUND PHOTOS -->
+  <div class="bg-photos">
+    <img src="assets/indexpic1.JPG">
+    <img src="assets/indexpic2.JPG">
+    <img src="assets/indexpic3.JPG">
+  </div>
+
+  <div class="card">
+    <h1>Will You Be My Valentine? 💖</h1>
+
+    <div class="buttons">
+      <button id="yesBtn">YES ✨</button>
+      <button id="noBtn">NO 😔</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

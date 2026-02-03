@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+
+# Windows
+Thumbs.db
+*.lnk
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Optional: Uncomment if keeping node_modules
+# node_modules/
+
+# Build/Dist (if you add a build process later)
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
